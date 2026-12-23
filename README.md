@@ -6,7 +6,7 @@ AI Hear 是一个面向婴幼儿房间的竞赛监护原型：在 STM32H743 上�
 
 ## 作者与开发方式
 
-本项目由 [xdu-llk](https://github.com/xdu-llk) 独立完成。开发过程中使用 AI 工具辅助代码开发、代码组织和问题排查，项目的方案取舍、系统集成与最终交付由作者负责。
+开发过程中使用 AI 工具辅助代码开发、代码组织和问题排查，项目的方案取舍、系统集成与最终交付由作者负责。
 
 工程使用了 STM32 HAL、FreeRTOS、TensorFlow Lite Micro、CMSIS-DSP、CMSIS-NN 等第三方组件，保留各自的版权声明与许可证。
 
